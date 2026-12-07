@@ -2,7 +2,7 @@
 
 3D-printable keycaps for the [Keychron K3 Ultra 8K](https://www.keychron.com/products/keychron-k3-ultra-8k-wireless-custom-mechanical-keyboard).
 
-[☕ Buy me a coffee](https://www.buymeacoffee.com/thomer)
+<a href="https://www.buymeacoffee.com/thomer"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy me a coffee" width="170"></a>
 
 ## Keys
 
