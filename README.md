@@ -2,6 +2,8 @@
 
 3D-printable keycaps for the [Keychron K3 Ultra 8K](https://www.keychron.com/products/keychron-k3-ultra-8k-wireless-custom-mechanical-keyboard).
 
+[☕ Buy me a coffee](https://www.buymeacoffee.com/thomer)
+
 ## Keys
 
 - [Flat](keys/flat)
@@ -39,5 +41,3 @@ A drop of resin is smoother than a printed bump. Print a key without a bump, add
 - [K3 Ultra 8K](https://www.keychron.com/products/keychron-k3-ultra-8k-wireless-custom-mechanical-keyboard)
 - Untested: [K3 Pro](https://www.keychron.com/products/keychron-k3-pro-qmk-via-wireless-custom-mechanical-keyboard), [K3 Max](https://www.keychron.com/products/keychron-k3-max-qmk-via-wireless-custom-mechanical-keyboard) (Keychron sells them the [same keycaps](https://www.keychron.com/products/black-transparent-low-profile-lsa-full-set-keycap-set))
 - Does not fit the original [K3](https://www.keychron.com/products/keychron-k3-wireless-mechanical-keyboard)
-
-☕ [Buy me a coffee](https://www.buymeacoffee.com/thomer)
